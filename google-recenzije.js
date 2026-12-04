@@ -11,7 +11,6 @@
   var badge = document.querySelector('[data-g-badge]');
   var naslov = document.querySelector('[data-g-naslov]');
   var lista = document.getElementById('g-recenzije');
-  var sve = document.querySelector('[data-g-sve]');
   if (!badge && !naslov && !lista) return;
 
   function recenzija(n) {
@@ -47,10 +46,8 @@
       badge.innerHTML = '<b>' + ocena(r) + '</b>' + zvezde(r, false) + '<span></span>';
       badge.lastChild.textContent = tekst;
       badge.setAttribute('aria-label', 'Ocena ' + ocena(r) + ' od 5, ' + tekst);
-      badge.href = mapa;
     }
     if (naslov) naslov.textContent = tekst.charAt(0).toUpperCase() + tekst.slice(1) + ', prosečna ocena ' + ocena(r);
-    if (sve) sve.href = mapa;
 
     var rev = (p.reviews || []).filter(function (x) { return (x.originalText || x.text); }).slice(0, NAJVISE);
     if (!lista || !rev.length) return;
