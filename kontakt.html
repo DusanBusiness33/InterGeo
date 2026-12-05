@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kontakt – INTERGEO geodetski studio, Zvezdara i Vračar | 063 320 380</title>
-<meta name="description" content="Pozovite 063 320 380 ili pišite na Viber, WhatsApp ili studiointergeo@gmail.com. Kancelarije: Ruzveltova 4 (Zvezdara) i Gročanska 6 (Vračar). Svakog dana od 7 do 21 h.">
+<title>Kontakt – INTERGEO geodetski studio, Ruzveltova 4, Beograd | 063 320 380</title>
+<meta name="description" content="Pozovite 063 320 380 ili pišite na Viber, WhatsApp ili studiointergeo@gmail.com. Adresa kancelarije je Ruzveltova 4, Beograd. Svakog dana od 7 do 21 h.">
 <link rel="canonical" href="https://intergeo.rs/kontakt.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kontakt – INTERGEO geodetski studio, Zvezdara i Vračar | 063 320 380">
-<meta property="og:description" content="Pozovite 063 320 380 ili pišite na Viber, WhatsApp ili studiointergeo@gmail.com. Kancelarije: Ruzveltova 4 (Zvezdara) i Gročanska 6 (Vračar). Svakog dana od 7 do 21 h.">
+<meta property="og:title" content="Kontakt – INTERGEO geodetski studio, Ruzveltova 4, Beograd | 063 320 380">
+<meta property="og:description" content="Pozovite 063 320 380 ili pišite na Viber, WhatsApp ili studiointergeo@gmail.com. Adresa kancelarije je Ruzveltova 4, Beograd. Svakog dana od 7 do 21 h.">
 <meta property="og:url" content="https://intergeo.rs/kontakt.html">
 <meta property="og:image" content="https://intergeo.rs/intergeo-hero-geometar.jpg">
 <meta property="og:locale" content="sr_RS">
@@ -44,7 +44,7 @@
   {
    "@type": "ContactPage",
    "url": "https://intergeo.rs/kontakt.html",
-   "name": "Kontakt – INTERGEO geodetski studio, Zvezdara i Vračar | 063 320 380",
+   "name": "Kontakt – INTERGEO geodetski studio, Ruzveltova 4, Beograd | 063 320 380",
    "about": {
     "@id": "https://intergeo.rs/#studio"
    }
@@ -79,22 +79,12 @@
     "opens": "07:00",
     "closes": "21:00"
    },
-   "address": [
-    {
-     "@type": "PostalAddress",
-     "streetAddress": "Ruzveltova 4",
-     "addressLocality": "Beograd",
-     "addressRegion": "Zvezdara",
-     "addressCountry": "RS"
-    },
-    {
-     "@type": "PostalAddress",
-     "streetAddress": "Gročanska 6",
-     "addressLocality": "Beograd",
-     "addressRegion": "Vračar",
-     "addressCountry": "RS"
-    }
-   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ruzveltova 4",
+    "addressLocality": "Beograd",
+    "addressCountry": "RS"
+   },
    "geo": {
     "@type": "GeoCoordinates",
     "latitude": 44.8061284,
@@ -756,6 +746,17 @@ h1,h2,h3{text-wrap:balance}
   .kicker{white-space:nowrap;font-size:clamp(.58rem,2.95vw,.69rem);letter-spacing:.07em}
   .foot-bottom span{white-space:nowrap;font-size:clamp(.72rem,3.7vw,.875rem)}
 }
+
+/* InterGeo: keep office and call labels intact across layouts. */
+.ig-office-line,.ig-call-line,.ig-phone-line{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.ig-call-line{flex:0 0 auto}
+a.ig-call-btn{box-sizing:border-box;max-inline-size:100%;min-inline-size:0;white-space:nowrap}
+a.ig-call-btn>.icon{flex-shrink:0}
+@media(max-width:480px){
+  a.btn.ig-call-btn{gap:clamp(7px,2vw,10px);padding-inline:clamp(10px,3.25vw,16px)}
+  a.btn.ig-call-btn>.ig-call-line{font-size:clamp(.875rem,4.15vw,1.1rem);letter-spacing:normal}
+  h3>.ig-office-line{font-size:clamp(1rem,4.8vw,1.325rem)}
+}
 </style>
 </head>
 <body>
@@ -789,11 +790,10 @@ h1,h2,h3{text-wrap:balance}
 <div class="topbar">
   <div class="wrap">
     <ul class="addr">
-      <li><svg class="icon"><use href="#i-pin"/></svg>Ruzveltova 4, Zvezdara</li>
-      <li class="hide-m"><svg class="icon"><use href="#i-pin"/></svg>Gročanska 6, Vračar</li>
+      <li><svg class="icon"><use href="#i-pin"/></svg><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
     </ul>
     <ul>
-      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380">063 320 380</a></li>
+      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
       <li class="hide-m"><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
       <li><svg class="icon"><use href="#i-clock"/></svg>Svakog dana 7–21&nbsp;h</li>
     </ul>
@@ -807,7 +807,7 @@ h1,h2,h3{text-wrap:balance}
     </a>
     <nav class="nav" aria-label="Glavni meni">
       <ul id="meni"><li><a class="link" href="o-nama.html">O nama</a></li><li><a class="link" href="usluge.html">Usluge</a></li><li><a class="link" href="cena-usluge.html">Cene usluga</a></li><li><a class="link" href="kontakt.html" aria-current="page">Kontakt</a></li></ul>
-      <a class="btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg>063 320 380</a>
+      <a class="btn ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="ig-call-line">063 320 380</span></a>
       <a class="call-mobile" href="tel:+38163320380" aria-label="Pozovite 063 320 380"><svg class="icon"><use href="#i-phone"/></svg></a>
       <button class="menu-btn" type="button" aria-controls="meni" aria-expanded="false" aria-label="Otvori meni"><svg class="icon i-open"><use href="#i-menu"/></svg><svg class="icon i-close"><use href="#i-x"/></svg></button>
     </nav>
@@ -819,10 +819,10 @@ h1,h2,h3{text-wrap:balance}
   <div class="wrap">
     <ol class="crumbs"><li><a href="index.html">Početna</a></li><li aria-current="page">Kontakt</li></ol>
     <span class="kicker">Kontakt</span>
-    <h1>Kontakt i kancelarije u Beogradu</h1>
+    <h1>Kontakt i adresa studija</h1>
     <p class="lead">Najbrže ćete nas dobiti telefonom, svakog dana od 7 do 21&nbsp;h. Dolazak u kancelariju zakažite unapred telefonom.</p>
     <div class="hero-actions">
-      <a class="btn btn--big" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num">Pozovite 063 320 380</span></a>
+      <a class="btn btn--big ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num"><span class="ig-call-line">Pozovite 063 320 380</span></span></a>
       <p class="hero-note">Konsultacija je besplatna.</p>
     </div>
   </div>
@@ -834,7 +834,7 @@ h1,h2,h3{text-wrap:balance}
       <span class="kicker">Direktno</span>
       <h2>Telefon, poruka ili e-mail</h2>
       <ul class="contact-lines">
-        <li><svg class="icon"><use href="#i-phone"/></svg><div><small>Telefon</small><a href="tel:+38163320380">063 320 380</a></div></li>
+        <li><svg class="icon"><use href="#i-phone"/></svg><div><small>Telefon</small><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></div></li>
         <li><svg class="icon"><use href="#i-mail"/></svg><div><small>E-mail</small><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></div></li>
         <li><svg class="icon"><use href="#i-clock"/></svg><div><small>Radno vreme</small><strong>Svakog dana 7–21&nbsp;h</strong></div></li>
       </ul>
@@ -845,16 +845,9 @@ h1,h2,h3{text-wrap:balance}
     </div>
     <div class="offices">
       <article class="office">
-        <span class="tag">Kancelarija 1</span>
-        <h3>Ruzveltova 4</h3>
-        <p>Zvezdara, Beograd</p>
+        <span class="tag">Adresa</span>
+        <h3><span class="ig-office-line">Ruzveltova 4, Beograd</span></h3>
         <a class="map" href="https://www.google.com/maps/place/?q=place_id:ChIJj9ctrYd7WkcRUtGckUCigCw" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg>Otvorite u Google mapama</a>
-      </article>
-      <article class="office">
-        <span class="tag">Kancelarija 2</span>
-        <h3>Gročanska 6</h3>
-        <p>Vračar, Beograd</p>
-        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Gro%C4%8Danska%206%2C%20Beograd" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg>Otvorite u Google mapama</a>
       </article>
     </div>
   </div>
@@ -925,7 +918,7 @@ h1,h2,h3{text-wrap:balance}
         <p>Na upit odgovaramo telefonom ili porukom, u okviru radnog vremena. Pre početka posla kažemo vam šta je potrebno za vaš slučaj i kolika je cena.</p>
         <div class="meta">
           <span><svg class="icon"><use href="#i-clock"/></svg>Svakog dana 7–21&nbsp;h</span>
-          <span><svg class="icon"><use href="#i-phone"/></svg>063 320 380</span>
+          <span><svg class="icon"><use href="#i-phone"/></svg><span class="ig-phone-line">063 320 380</span></span>
         </div>
       </div>
     </aside>
@@ -974,10 +967,9 @@ h1,h2,h3{text-wrap:balance}
       <div>
         <h4>Kontakt</h4>
         <ul>
-          <li><a href="tel:+38163320380">063 320 380</a></li>
+          <li><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
           <li><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
-          <li>Ruzveltova 4, Zvezdara</li>
-          <li>Gročanska 6, Vračar</li>
+          <li><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
           <li>Svakog dana 7–21&nbsp;h</li>
         </ul>
       </div>
@@ -1012,7 +1004,7 @@ h1,h2,h3{text-wrap:balance}
       <a class="dc-btn dc-btn--wa" href="https://wa.me/38163320380?text=Dobar%20dan%2C%20pi%C5%A1em%20sa%20sajta%20INTERGEO." target="_blank" rel="noopener"><svg class="icon"><use href="#i-msg"/></svg>WhatsApp</a>
       <a class="dc-btn dc-btn--viber" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-phone"/></svg>Viber</a>
     </div>
-    <a class="dc-call" href="tel:+38163320380">ili pozovite 063 320 380</a>
+    <a class="dc-call ig-call-btn" href="tel:+38163320380"><span class="ig-call-line">ili pozovite 063 320 380</span></a>
   </div>
   <button class="dc-toggle" type="button" aria-expanded="false" aria-controls="dc-panel"><span class="dc-toggle-ic"><svg class="icon"><use href="#i-chat"/></svg></span><span class="label">Pitajte nas</span><i class="dc-badge" aria-hidden="true"></i></button>
 </div>

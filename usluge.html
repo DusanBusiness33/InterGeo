@@ -867,6 +867,19 @@ h1,h2,h3{text-wrap:balance}
   .kicker{white-space:nowrap;font-size:clamp(.58rem,2.95vw,.69rem);letter-spacing:.07em}
   .foot-bottom span{white-space:nowrap;font-size:clamp(.72rem,3.7vw,.875rem)}
 }
+
+.ulist .starting-price { display: block; margin-top: .3rem; color: var(--muted); font-family: var(--body); font-weight: 500; font-size: .95rem; }
+
+/* InterGeo: keep office and call labels intact across layouts. */
+.ig-office-line,.ig-call-line,.ig-phone-line{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.ig-call-line{flex:0 0 auto}
+a.ig-call-btn{box-sizing:border-box;max-inline-size:100%;min-inline-size:0;white-space:nowrap}
+a.ig-call-btn>.icon{flex-shrink:0}
+@media(max-width:480px){
+  a.btn.ig-call-btn{gap:clamp(7px,2vw,10px);padding-inline:clamp(10px,3.25vw,16px)}
+  a.btn.ig-call-btn>.ig-call-line{font-size:clamp(.875rem,4.15vw,1.1rem);letter-spacing:normal}
+  h3>.ig-office-line{font-size:clamp(1rem,4.8vw,1.325rem)}
+}
 </style>
 </head>
 <body>
@@ -900,11 +913,10 @@ h1,h2,h3{text-wrap:balance}
 <div class="topbar">
   <div class="wrap">
     <ul class="addr">
-      <li><svg class="icon"><use href="#i-pin"/></svg>Ruzveltova 4, Zvezdara</li>
-      <li class="hide-m"><svg class="icon"><use href="#i-pin"/></svg>Gročanska 6, Vračar</li>
+      <li><svg class="icon"><use href="#i-pin"/></svg><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
     </ul>
     <ul>
-      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380">063 320 380</a></li>
+      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
       <li class="hide-m"><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
       <li><svg class="icon"><use href="#i-clock"/></svg>Svakog dana 7–21&nbsp;h</li>
     </ul>
@@ -918,7 +930,7 @@ h1,h2,h3{text-wrap:balance}
     </a>
     <nav class="nav" aria-label="Glavni meni">
       <ul id="meni"><li><a class="link" href="o-nama.html">O nama</a></li><li><a class="link" href="usluge.html" aria-current="page">Usluge</a></li><li><a class="link" href="cena-usluge.html">Cene usluga</a></li><li><a class="link" href="kontakt.html">Kontakt</a></li></ul>
-      <a class="btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg>063 320 380</a>
+      <a class="btn ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="ig-call-line">063 320 380</span></a>
       <a class="call-mobile" href="tel:+38163320380" aria-label="Pozovite 063 320 380"><svg class="icon"><use href="#i-phone"/></svg></a>
       <button class="menu-btn" type="button" aria-controls="meni" aria-expanded="false" aria-label="Otvori meni"><svg class="icon i-open"><use href="#i-menu"/></svg><svg class="icon i-close"><use href="#i-x"/></svg></button>
     </nav>
@@ -930,62 +942,62 @@ h1,h2,h3{text-wrap:balance}
   <div class="wrap">
     <ol class="crumbs"><li><a href="index.html">Početna</a></li><li aria-current="page">Usluge</li></ol>
     <span class="kicker">Usluge</span>
-    <h1>Sve geodetske usluge na jednom mestu</h1>
-    <p class="lead">Ovo je spisak svih usluga koje radimo. Usluge sa strelicom imaju stranicu sa opisom postupka. Za sve ostale pozovite nas ili pošaljite upit.</p>
+    <h1>Geodetske usluge studija INTERGEO</h1>
+    <p class="lead">Pregled obuhvata geodetsko snimanje, izradu tehničkih podloga i elaborata, radove na parcelama i pribavljanje katastarske dokumentacije. Uz svaki naziv navedena je početna cena usluge u dinarima.</p>
     <div class="hero-actions">
-      <a class="btn btn--big" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num">Pozovite 063 320 380</span></a>
-      <p class="hero-note">Konsultacija je besplatna. Reći ćemo vam koja usluga vam je potrebna.</p>
+      <a class="btn btn--big ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num"><span class="ig-call-line">Pozovite 063 320 380</span></span></a>
+      <p class="hero-note">Tokom besplatne konsultacije utvrđujemo koja usluga odgovara nameni za koju vam je potrebna dokumentacija.</p>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <!-- Cene se dodaju naknadno: u red usluge ide <span class="price">…</span> iza naziva. -->
     <ol class="ulist">
-      <li><a class="row" href="geodetski-snimak.html"><span class="no" aria-hidden="true">01</span><span>Geodetski snimak</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="ucrtavanje-u-katastar.html"><span class="no" aria-hidden="true">02</span><span>Elaborat geodetskih radova / ucrtavanje objekata u katastar</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="legalizacija.html"><span class="no" aria-hidden="true">03</span><span>Legalizacija objekata</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="etaziranje.html"><span class="no" aria-hidden="true">04</span><span>Specifikacija posebnih delova objekta – etažiranje</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="katastarsko-topografski-plan.html"><span class="no" aria-hidden="true">05</span><span>Katastarsko-topografski plan</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="topografski-plan.html"><span class="no" aria-hidden="true">06</span><span>Topografski plan</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="odvajanje-javne-saobracajnice.html"><span class="no" aria-hidden="true">07</span><span>Odvajanje javnog od ostalog građevinskog zemljišta – odvajanje javne saobraćajnice</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="spajanje-parcela.html"><span class="no" aria-hidden="true">08</span><span>Spajanje parcela istih vlasnika</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="omedjavanje-parcele.html"><span class="no" aria-hidden="true">09</span><span>Omeđavanje parcele</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="deoba-parcele.html"><span class="no" aria-hidden="true">10</span><span>Deoba parcele</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="row"><span class="no" aria-hidden="true">11</span><span>Skica načina korišćenja parcele</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">12</span><span>Identifikacija parcele na terenu</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">13</span><span>Projekat preparcelacije</span></span></li>
-      <li><a class="row" href="geodetski-snimak-temelja.html"><span class="no" aria-hidden="true">14</span><span>Geodetski snimak temelja</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="row"><span class="no" aria-hidden="true">15</span><span>Obeležavanje temelja</span></span></li>
-      <li><a class="row" href="geodetski-snimak-konstrukcije.html"><span class="no" aria-hidden="true">16</span><span>Geodetski snimak izvedenog objekta u konstruktivnom smislu</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="kucni-broj.html"><span class="no" aria-hidden="true">17</span><span>Dobijanje kućnog broja</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="row" href="upis-stana-u-katastar.html"><span class="no" aria-hidden="true">18</span><span>Nalaz i mišljenje veštaka građevinske struke</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="row"><span class="no" aria-hidden="true">19</span><span>Uklanjanje / brisanje objekata iz katastra</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">20</span><span>Elaborat geodetskih radova podzemnih instalacija</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">21</span><span>Tehnički prijem objekata – upotrebna dozvola</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">22</span><span>Merenje udaljenosti kladionica do škole</span></span></li>
-      <li><a class="row" href="merenje-stana-za-porez.html"><span class="no" aria-hidden="true">23</span><span>Merenje stana, kuće, poslovnog prostora radi tačne površine / poreza</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><span class="row"><span class="no" aria-hidden="true">24</span><span>Računanje kubature iskopa i nasipa</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">25</span><span>Uverenje o kućnom broju</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">26</span><span>Uverenje o istorijatu promena na nepokretnosti</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">27</span><span>Izdavanje uverenja o prethodnim zahtevima na parceli / objektu / posebnom delu objekta</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">28</span><span>Kopija plana</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">29</span><span>Kopija plana podzemnih instalacija</span></span></li>
-      <li><span class="row"><span class="no" aria-hidden="true">30</span><span>List nepokretnosti</span></span></li>
+      <li><a class="row" href="geodetski-snimak.html"><span class="no" aria-hidden="true">01</span><span>Geodetski snimak<small class="starting-price">od 20.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="ucrtavanje-u-katastar.html"><span class="no" aria-hidden="true">02</span><span>Elaborat geodetskih radova – ucrtavanje objekta u katastar<small class="starting-price">od 35.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="legalizacija.html"><span class="no" aria-hidden="true">03</span><span>Legalizacija objekata<small class="starting-price">od 35.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="etaziranje.html"><span class="no" aria-hidden="true">04</span><span>Specifikacija posebnih delova objekta – etažiranje<small class="starting-price">od 25.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="katastarsko-topografski-plan.html"><span class="no" aria-hidden="true">05</span><span>Katastarsko-topografski plan (KTP)<small class="starting-price">od 29.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="topografski-plan.html"><span class="no" aria-hidden="true">06</span><span>Topografski plan<small class="starting-price">od 29.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="odvajanje-javne-saobracajnice.html"><span class="no" aria-hidden="true">07</span><span>Odvajanje javnog od ostalog građevinskog zemljišta – odvajanje javne saobraćajnice<small class="starting-price">od 47.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="spajanje-parcela.html"><span class="no" aria-hidden="true">08</span><span>Spajanje parcela istih vlasnika<small class="starting-price">od 30.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="omedjavanje-parcele.html"><span class="no" aria-hidden="true">09</span><span>Omeđavanje parcele<small class="starting-price">od 24.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="deoba-parcele.html"><span class="no" aria-hidden="true">10</span><span>Deoba parcele<small class="starting-price">od 24.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><span class="row"><span class="no" aria-hidden="true">11</span><span>Skica načina korišćenja parcele<small class="starting-price">od 24.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">12</span><span>Identifikacija parcele na terenu<small class="starting-price">od 15.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">13</span><span>Projekat preparcelacije (geometar i arhitekta)<small class="starting-price">od 240.000&nbsp;din.</small></span></span></li>
+      <li><a class="row" href="geodetski-snimak-temelja.html"><span class="no" aria-hidden="true">14</span><span>Geodetski snimak temelja<small class="starting-price">od 25.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><span class="row"><span class="no" aria-hidden="true">15</span><span>Obeležavanje temelja<small class="starting-price">od 18.000&nbsp;din.</small></span></span></li>
+      <li><a class="row" href="geodetski-snimak-konstrukcije.html"><span class="no" aria-hidden="true">16</span><span>Geodetski snimak izvedenog objekta u konstruktivnom smislu<small class="starting-price">od 25.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="kucni-broj.html"><span class="no" aria-hidden="true">17</span><span>Dobijanje kućnog broja<small class="starting-price">od 18.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="row" href="upis-stana-u-katastar.html"><span class="no" aria-hidden="true">18</span><span>Nalaz i mišljenje veštaka građevinske struke – upis stana u katastar<small class="starting-price">od 40.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><span class="row"><span class="no" aria-hidden="true">19</span><span>Nalaz i mišljenje veštaka geodetske struke<small class="starting-price">od 50.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">20</span><span>Uklanjanje – brisanje objekta iz katastra<small class="starting-price">od 30.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">21</span><span>Elaborat geodetskih radova podzemnih instalacija<small class="starting-price">od 30.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">22</span><span>Tehnički prijem objekta – postupak za upotrebnu dozvolu<small class="starting-price">od 100.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">23</span><span>Merenje udaljenosti kladionice od škole<small class="starting-price">od 60.000&nbsp;din.</small></span></span></li>
+      <li><a class="row" href="merenje-stana-za-porez.html"><span class="no" aria-hidden="true">24</span><span>Merenje stana, kuće ili poslovnog prostora radi utvrđivanja tačne površine<small class="starting-price">od 30.000&nbsp;din.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><span class="row"><span class="no" aria-hidden="true">25</span><span>Računanje kubature iskopa i nasipa<small class="starting-price">od 30.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">26</span><span>Uverenje o kućnom broju<small class="starting-price">od 12.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">27</span><span>Uverenje o istorijatu promena na nepokretnosti<small class="starting-price">od 12.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">28</span><span>Izdavanje uverenja o prethodnim zahtevima na parceli, objektu ili posebnom delu objekta<small class="starting-price">od 12.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">29</span><span>Kopija plana<small class="starting-price">od 5.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">30</span><span>Kopija plana podzemnih instalacija<small class="starting-price">od 5.000&nbsp;din.</small></span></span></li>
+      <li><span class="row"><span class="no" aria-hidden="true">31</span><span>List nepokretnosti<small class="starting-price">od 1.000&nbsp;din.</small></span></span></li>
     </ol>
-    <p class="ulist-note">Cena svake usluge zavisi od parcele, objekta i obima posla. Na stranici <a href="cena-usluge.html">Cene usluga</a> piše od čega tačno zavisi i kako da je brzo saznate.</p>
+    <p class="ulist-note">Za pojedinačne uslove obračuna, informacije o administrativnim taksama i pripremi ponude pogledajte <a href="cena-usluge.html">cenovnik geodetskih usluga</a>.</p>
   </div>
 </section>
 
 <section class="cta-band">
   <div class="wrap">
     <div>
-      <h2>Opišite nam slučaj, a mi ćemo vam reći šta je potrebno</h2>
-      <p>Pozovite nas ili pošaljite poruku. U kratkom razgovoru saznaćete koje snimanje vam je potrebno i kolika je cena.</p>
+      <h2>Zahtev za ponudu</h2>
+      <p>Navedite adresu ili broj katastarske parcele, katastarsku opštinu i svrhu za koju vam je potrebna dokumentacija.</p>
     </div>
     <div class="acts">
-      <a class="btn btn--big" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num">Pozovite 063 320 380</span></a>
+      <a class="btn btn--big ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num"><span class="ig-call-line">Pozovite 063 320 380</span></span></a>
       <a class="btn btn--ghost btn--big" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-msg"/></svg>Viber</a>
     </div>
   </div>
@@ -1016,10 +1028,9 @@ h1,h2,h3{text-wrap:balance}
       <div>
         <h4>Kontakt</h4>
         <ul>
-          <li><a href="tel:+38163320380">063 320 380</a></li>
+          <li><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
           <li><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
-          <li>Ruzveltova 4, Zvezdara</li>
-          <li>Gročanska 6, Vračar</li>
+          <li><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
           <li>Svakog dana 7–21&nbsp;h</li>
         </ul>
       </div>
@@ -1054,7 +1065,7 @@ h1,h2,h3{text-wrap:balance}
       <a class="dc-btn dc-btn--wa" href="https://wa.me/38163320380?text=Dobar%20dan%2C%20pi%C5%A1em%20sa%20sajta%20INTERGEO." target="_blank" rel="noopener"><svg class="icon"><use href="#i-msg"/></svg>WhatsApp</a>
       <a class="dc-btn dc-btn--viber" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-phone"/></svg>Viber</a>
     </div>
-    <a class="dc-call" href="tel:+38163320380">ili pozovite 063 320 380</a>
+    <a class="dc-call ig-call-btn" href="tel:+38163320380"><span class="ig-call-line">ili pozovite 063 320 380</span></a>
   </div>
   <button class="dc-toggle" type="button" aria-expanded="false" aria-controls="dc-panel"><span class="dc-toggle-ic"><svg class="icon"><use href="#i-chat"/></svg></span><span class="label">Pitajte nas</span><i class="dc-badge" aria-hidden="true"></i></button>
 </div>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Geometar Beograd – cena geodetskih usluga | INTERGEO</title>
-<meta name="description" content="Kolika je cena geometra u Beogradu? Saznajte od čega zavisi cena snimanja, omeđavanja i deobe parcele. Za procenu pozovite INTERGEO: 063 320 380.">
+<title>Cenovnik geodetskih usluga u Beogradu | INTERGEO</title>
+<meta name="description" content="Početne cene geodetskog snimanja, izrade elaborata, omeđavanja i deobe parcela u Beogradu. Pregled usluga studija INTERGEO i uslova za izradu ponude.">
 <link rel="canonical" href="https://intergeo.rs/cena-usluge.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Geometar Beograd – cena geodetskih usluga | INTERGEO">
-<meta property="og:description" content="Od čega zavisi cena geodetske usluge i kako da brzo dobijete tačnu cenu. Besplatna konsultacija. INTERGEO, 063 320 380.">
+<meta property="og:title" content="Cenovnik geodetskih usluga u Beogradu | INTERGEO">
+<meta property="og:description" content="Početne cene geodetskog snimanja, izrade elaborata, omeđavanja i deobe parcela u Beogradu. Pregled usluga studija INTERGEO i uslova za izradu ponude.">
 <meta property="og:url" content="https://intergeo.rs/cena-usluge.html">
 <meta property="og:image" content="https://intergeo.rs/intergeo-hero-geometar.jpg">
 <meta property="og:locale" content="sr_RS">
@@ -695,6 +695,36 @@ h1,h2,h3{text-wrap:balance}
   .kicker{white-space:nowrap;font-size:clamp(.58rem,2.95vw,.69rem);letter-spacing:.07em}
   .foot-bottom span{white-space:nowrap;font-size:clamp(.72rem,3.7vw,.875rem)}
 }
+
+.price-section + .price-section { margin-top: 3.5rem; }
+.price-section h2, #ponuda, #cenovnik { scroll-margin-top: 7rem; }
+.price-section p { margin: .8rem 0 1.4rem; }
+.rate-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.rate-table th, .rate-table td { padding: .85rem .9rem; text-align: left; vertical-align: top; }
+.rate-table thead th { background: var(--navy); color: white; font-family: var(--head); font-size: .95rem; }
+.rate-table tbody th, .rate-table td { border-bottom: 1px solid var(--line); }
+.rate-table tbody th, .prose .rate-table a { font-weight: 500; }
+.rate-table tbody tr:nth-child(even) { background: var(--soft); }
+.rate-table th:last-child, .rate-table td { text-align: right; }
+.rate-table td { white-space: nowrap; color: var(--navy); font-weight: 650; }
+.price-index ul { list-style: none; margin: .8rem 0 0; padding: 0; }
+.price-index li + li { margin-top: .75rem; }
+.price-index a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 520px) {
+  .rate-table th, .rate-table td { padding: .75rem .45rem; }
+  .rate-table { font-size: 1rem; }
+}
+
+/* InterGeo: keep office and call labels intact across layouts. */
+.ig-office-line,.ig-call-line,.ig-phone-line{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.ig-call-line{flex:0 0 auto}
+a.ig-call-btn{box-sizing:border-box;max-inline-size:100%;min-inline-size:0;white-space:nowrap}
+a.ig-call-btn>.icon{flex-shrink:0}
+@media(max-width:480px){
+  a.btn.ig-call-btn{gap:clamp(7px,2vw,10px);padding-inline:clamp(10px,3.25vw,16px)}
+  a.btn.ig-call-btn>.ig-call-line{font-size:clamp(.875rem,4.15vw,1.1rem);letter-spacing:normal}
+  h3>.ig-office-line{font-size:clamp(1rem,4.8vw,1.325rem)}
+}
 </style>
 </head>
 <body>
@@ -728,11 +758,10 @@ h1,h2,h3{text-wrap:balance}
 <div class="topbar">
   <div class="wrap">
     <ul class="addr">
-      <li><svg class="icon"><use href="#i-pin"/></svg>Ruzveltova 4, Zvezdara</li>
-      <li class="hide-m"><svg class="icon"><use href="#i-pin"/></svg>Gročanska 6, Vračar</li>
+      <li><svg class="icon"><use href="#i-pin"/></svg><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
     </ul>
     <ul>
-      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380">063 320 380</a></li>
+      <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
       <li class="hide-m"><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
       <li><svg class="icon"><use href="#i-clock"/></svg>Svakog dana 7–21&nbsp;h</li>
     </ul>
@@ -746,7 +775,7 @@ h1,h2,h3{text-wrap:balance}
     </a>
     <nav class="nav" aria-label="Glavni meni">
       <ul id="meni"><li><a class="link" href="o-nama.html">O nama</a></li><li><a class="link" href="usluge.html">Usluge</a></li><li><a class="link" href="cena-usluge.html" aria-current="page">Cene usluga</a></li><li><a class="link" href="kontakt.html">Kontakt</a></li></ul>
-      <a class="btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg>063 320 380</a>
+      <a class="btn ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="ig-call-line">063 320 380</span></a>
       <a class="call-mobile" href="tel:+38163320380" aria-label="Pozovite 063 320 380"><svg class="icon"><use href="#i-phone"/></svg></a>
       <button class="menu-btn" type="button" aria-controls="meni" aria-expanded="false" aria-label="Otvori meni"><svg class="icon i-open"><use href="#i-menu"/></svg><svg class="icon i-close"><use href="#i-x"/></svg></button>
     </nav>
@@ -757,85 +786,119 @@ h1,h2,h3{text-wrap:balance}
 <section class="page-hero">
   <div class="wrap">
     <ol class="crumbs"><li><a href="index.html">Početna</a></li><li aria-current="page">Cene usluga</li></ol>
-    <span class="kicker">Cene usluga</span>
-    <h1>Cena geometra u Beogradu: kako se određuje</h1>
-    <p class="lead">Ista usluga na dve različite parcele može imati različitu cenu. Klijenti pritom često naruče snimanje koje za njihov slučaj nije potrebno. Zato cenu određujemo posle kratkog razgovora.</p>
+    <h1>Cenovnik geodetskih usluga u Beogradu</h1>
+    <p class="lead">U cenovniku studija INTERGEO navedene su početne cene geodetskih usluga za područje Beograda i okoline. Konačnu cenu utvrđujemo pre početka radova, na osnovu podataka o nepokretnosti, raspoložive dokumentacije i namene za koju je geodetska usluga potrebna.</p>
     <div class="hero-actions">
-      <a class="btn btn--big" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num">Pitajte za cenu 063 320 380</span></a>
-      <p class="hero-note">Konsultacija je besplatna. Ako neko snimanje za vaš slučaj nije potrebno, reći ćemo vam to unapred.</p>
+      <a class="btn btn--big" href="#cenovnik">Pregled cena</a>
+      <a class="btn btn--ghost btn--big" href="kontakt.html#upit">Zatražite ponudu</a>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="cenovnik">
   <div class="wrap page-grid">
     <div class="prose">
-      <h2>Od čega zavisi cena</h2>
-      <p>Cena geodetske usluge zavisi od toga koliko posla ima na terenu i u kancelariji. Na to najviše utiče šest stvari.</p>
-      <ul class="factors">
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span><div><strong>Vrsta usluge</strong><span>Geodetski snimak, deoba parcele i etažiranje su različiti poslovi, pa im se i cene razlikuju.</span></div></li>
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#s-parcel"/></svg></span><div><strong>Površina i oblik parcele</strong><span>Veća parcela i parcela nepravilnog oblika imaju više tačaka koje treba izmeriti.</span></div></li>
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span><div><strong>Objekti</strong><span>Broj objekata, njihova veličina i namena. Kod zgrada i broj stanova i lokala.</span></div></li>
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><strong>Lokacija</strong><span>Gde se parcela nalazi i koliko je udaljena.</span></div></li>
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#s-situ"/></svg></span><div><strong>Teren i pristup</strong><span>Nagib, rastinje, ograde i način na koji se do parcele stiže.</span></div></li>
-        <li><span class="fi"><svg class="icon" aria-hidden="true"><use href="#s-katastar"/></svg></span><div><strong>Obim posla</strong><span>Da li je dovoljno merenje ili su potrebni i elaborat i predaja katastru.</span></div></li>
-      </ul>
-      <p>Neke usluge imaju i svoje faktore. Za <a href="geodetski-snimak.html">geodetski snimak</a> važni su veličina i namena objekta i broj objekata koje snimamo. Kod <a href="omedjavanje-parcele.html">omeđavanja parcele</a> cenu menjaju površina parcele i njena namena, na primer šuma, livada, njiva, bašta ili voćnjak. Kod <a href="deoba-parcele.html">deobe parcele</a>, važan je broj delova na koje se parcela deli.</p>
-      <div class="callout">
-        <strong>Takse katastra</strong>
-        <p>Za pojedine postupke Republički geodetski zavod naplaćuje republičku taksu. Njen iznos propisuje država i ne zavisi od geodetske organizacije.</p>
+      <section class="price-section" aria-labelledby="snimanje">
+        <h2 id="snimanje">Geodetsko snimanje i merenje</h2>
+        <p>Pre izrade plana utvrđujemo koje područje treba snimiti i koje podatke plan treba da sadrži za potrebe projektovanja. Na gradilištu razlikujemo obeležavanje temelja, kojim se projektovani položaj prenosi na teren, i snimanje temelja nakon njihovog izvođenja. U cenovniku su ove usluge iskazane odvojeno.</p>
+        <table class="rate-table" aria-labelledby="snimanje">
+          <thead><tr><th scope="col">Usluga</th><th scope="col">Početna cena</th></tr></thead>
+          <tbody>
+              <tr><th scope="row"><a href="geodetski-snimak.html">Geodetski snimak</a></th><td>20.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="katastarsko-topografski-plan.html">Katastarsko-topografski plan (KTP)</a></th><td>29.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="topografski-plan.html">Topografski plan</a></th><td>29.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Obeležavanje temelja</th><td>18.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="geodetski-snimak-temelja.html">Geodetski snimak temelja</a></th><td>25.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="geodetski-snimak-konstrukcije.html">Geodetski snimak izvedenog objekta u konstruktivnom smislu</a></th><td>25.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Elaborat geodetskih radova podzemnih instalacija</th><td>30.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="merenje-stana-za-porez.html">Merenje stana, kuće ili poslovnog prostora radi utvrđivanja tačne površine</a></th><td>30.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Računanje kubature iskopa i nasipa</th><td>30.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Merenje udaljenosti kladionice od škole</th><td>60.000&nbsp;din.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="price-section" aria-labelledby="parcele">
+        <h2 id="parcele">Parcele i građevinsko zemljište</h2>
+        <p>Identifikacijom parcele utvrđuje se njen položaj na terenu. Ako vlasnik planira postavljanje ograde duž međe, za pripremu ponude važno je znati koje granične tačke treba obeležiti. Pri deobi ili spajanju parcela polazi se od postojećeg stanja u katastru i promene koju vlasnik želi da sprovede.</p>
+        <table class="rate-table" aria-labelledby="parcele">
+          <thead><tr><th scope="col">Usluga</th><th scope="col">Početna cena</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">Identifikacija parcele na terenu</th><td>15.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="omedjavanje-parcele.html">Omeđavanje parcele</a></th><td>24.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Skica načina korišćenja parcele</th><td>24.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="deoba-parcele.html">Deoba parcele</a></th><td>24.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="spajanje-parcela.html">Spajanje parcela istih vlasnika</a></th><td>30.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="odvajanje-javne-saobracajnice.html">Odvajanje javnog od ostalog građevinskog zemljišta – odvajanje javne saobraćajnice</a></th><td>47.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Projekat preparcelacije (geometar i arhitekta)</th><td>240.000&nbsp;din.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="price-section" aria-labelledby="objekti">
+        <h2 id="objekti">Objekti, katastarski upis i veštačenja</h2>
+        <p>Za radove na objektu od značaja su njegova namena, broj etaža i posebnih delova, kao i tehnička dokumentacija kojom naručilac raspolaže. U ovoj grupi posebno su iskazane geodetske usluge, usluge veštačenja i tehnički prijem objekta.</p>
+        <table class="rate-table" aria-labelledby="objekti">
+          <thead><tr><th scope="col">Usluga</th><th scope="col">Početna cena</th></tr></thead>
+          <tbody>
+              <tr><th scope="row"><a href="ucrtavanje-u-katastar.html">Elaborat geodetskih radova – ucrtavanje objekta u katastar</a></th><td>35.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="legalizacija.html">Legalizacija objekata</a></th><td>35.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="etaziranje.html">Specifikacija posebnih delova objekta – etažiranje</a></th><td>25.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Uklanjanje – brisanje objekta iz katastra</th><td>30.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="kucni-broj.html">Dobijanje kućnog broja</a></th><td>18.000&nbsp;din.</td></tr>
+              <tr><th scope="row"><a href="upis-stana-u-katastar.html">Nalaz i mišljenje veštaka građevinske struke – upis stana u katastar</a></th><td>40.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Nalaz i mišljenje veštaka geodetske struke</th><td>50.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Tehnički prijem objekta – postupak za upotrebnu dozvolu</th><td>100.000&nbsp;din.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="price-section" aria-labelledby="dokumentacija">
+        <h2 id="dokumentacija">Katastarska dokumentacija i uverenja</h2>
+        <p>Prilikom podnošenja upita korisno je navesti tačan naziv dokumenta i svrhu za koju je zatražen. Uverenje o već određenom kućnom broju i usluga pripreme dokumentacije za određivanje kućnog broja predstavljaju dve različite stavke cenovnika.</p>
+        <table class="rate-table" aria-labelledby="dokumentacija">
+          <thead><tr><th scope="col">Usluga</th><th scope="col">Početna cena</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">List nepokretnosti</th><td>1.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Kopija plana</th><td>5.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Kopija plana podzemnih instalacija</th><td>5.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Uverenje o kućnom broju</th><td>12.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Uverenje o istorijatu promena na nepokretnosti</th><td>12.000&nbsp;din.</td></tr>
+              <tr><th scope="row">Izdavanje uverenja o prethodnim zahtevima na parceli, objektu ili posebnom delu objekta</th><td>12.000&nbsp;din.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <h2 id="ponuda">Kako se utvrđuje konačna cena</h2>
+      <p>Dve parcele iste površine mogu zahtevati različit obim merenja. Za izradu topografskog plana važni su pristupačnost terena, visinske razlike, broj objekata i detalji koje treba prikazati za potrebe projekta. Pri deobi parcele uzimaju se u obzir i broj delova koji nastaju deobom i dokumentacija potrebna za sprovođenje promene.</p>
+      <p>Pri etažiranju su za procenu posebno značajni broj stanova, lokala i drugih posebnih delova, njihov raspored po etažama i podudarnost izvedenog stanja sa tehničkom dokumentacijom. Zbog toga je pri prvom obraćanju korisno navesti šta je u katastru već evidentirano i koju promenu treba sprovesti.</p>
+      <div class="callout"><strong>Administrativne takse</strong>
+        <p>Iznosi u cenovniku odnose se na usluge studija INTERGEO. Ako su za konkretan postupak predviđene takse Republičkog geodetskog zavoda ili drugog nadležnog organa, one se plaćaju posebno.</p>
       </div>
-
-      <h2>Kako do tačne cene</h2>
-      <ol class="steps">
-        <li><span class="n">01</span><div><h3>Pozovete ili pišete</h3><p>Telefonom, na Viber, WhatsApp ili e-mailom, svaki dan od 7 do 21&nbsp;h.</p></div></li>
-        <li><span class="n">02</span><div><h3>Opišete šta vam je potrebno</h3><p>Prodaja, gradnja, upis, ograda. Od toga zavisi koje snimanje je stvarno potrebno.</p></div></li>
-        <li><span class="n">03</span><div><h3>Pošaljete podatke o parceli</h3><p>Broj katastarske parcele i katastarsku opštinu, ili adresu.</p></div></li>
-        <li><span class="n">04</span><div><h3>Dobijete cenu</h3><p>Cenu znate pre izlaska na teren.</p></div></li>
-      </ol>
-
-      <h2>Šta je dobro da imate spremno</h2>
-      <ul class="checklist">
-        <li><svg class="icon"><use href="#i-check"/></svg><span>broj katastarske parcele i katastarsku opštinu</span></li>
-        <li><svg class="icon"><use href="#i-check"/></svg><span>list nepokretnosti, ako ga imate</span></li>
-        <li><svg class="icon"><use href="#i-check"/></svg><span>projekat ili dozvolu, ako postoje</span></li>
-        <li><svg class="icon"><use href="#i-check"/></svg><span>kontakt osobe koja može da nas pusti na parcelu</span></li>
-      </ul>
-      <div class="callout">
-        <strong>Nemate ove podatke?</strong>
-        <p>Pozovite nas i opišite gde se nekretnina nalazi. Podatke iz katastra proverićemo umesto vas.</p>
+      <h2>Podaci potrebni za ponudu</h2>
+      <p>U upitu navedite adresu nepokretnosti ili broj katastarske parcele i naziv katastarske opštine. Ukratko opišite da li vam je dokumentacija potrebna za projektovanje, izgradnju, upis promene u katastar ili drugu namenu. Ako već posedujete projekat, dozvolu ili zahtev nadležnog organa, navedite i taj podatak.</p>
+      <p>Ukoliko ne znate tačan naziv usluge, dovoljno je da opišete zbog čega vam je potreban geometar. Na osnovu dostavljenih podataka možemo da odredimo koje radove treba predvideti i koju dokumentaciju treba izraditi.</p>
+    </div>
+    <aside class="aside" aria-label="Sadržaj cenovnika i kontakt">
+      <nav class="card price-index" aria-label="Oblasti usluga">
+        <h2>Oblasti usluga</h2>
+        <ul>
+          <li><a href="#snimanje">Geodetsko snimanje i merenje</a></li>
+          <li><a href="#parcele">Parcele i građevinsko zemljište</a></li>
+          <li><a href="#objekti">Objekti, katastarski upis i veštačenja</a></li>
+          <li><a href="#dokumentacija">Katastarska dokumentacija i uverenja</a></li>
+          <li><a href="#ponuda">Uslovi i priprema ponude</a></li>
+        </ul>
+      </nav>
+      <div class="card card-contact">
+        <h2>Konsultacije</h2>
+        <p>Za pitanja o izboru usluge i potrebnoj dokumentaciji na raspolaganju smo svakog dana od 7 do 21 čas.</p>
+        <a class="btn ig-call-btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="ig-call-line">063 320 380</span></a>
+        <div class="meta"><span><svg class="icon"><use href="#i-pin"/></svg><span class="ig-office-line">Ruzveltova 4, Beograd</span></span></div>
       </div>
-    </div>
-    <aside class="aside" aria-label="Kontakt i usluge">
-  <div class="card card-contact">
-    <h2>Niste sigurni šta vam treba?</h2>
-    <p>Opišite situaciju telefonom. Konsultacija je besplatna.</p>
-    <a class="btn" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg>063 320 380</a>
-    <a class="btn btn--ghost" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-msg"/></svg>Pišite na Viber</a>
-    <div class="meta">
-      <span><svg class="icon"><use href="#i-clock"/></svg>Svakog dana 7–21&nbsp;h</span>
-      <span><svg class="icon"><use href="#i-pin"/></svg>Ruzveltova 4 i Gročanska 6</span>
-    </div>
-  </div>
-  <div class="card card-links">
-    <h3>Usluge</h3>
-    <ul><li><a href="geodetski-snimak.html">Geodetski snimak <svg class="icon"><use href="#i-arrow"/></svg></a></li><li><a href="ucrtavanje-u-katastar.html">Elaborat geodetskih radova / ucrtavanje objekata u katastar <svg class="icon"><use href="#i-arrow"/></svg></a></li><li><a href="legalizacija.html">Legalizacija objekata <svg class="icon"><use href="#i-arrow"/></svg></a></li><li><a href="omedjavanje-parcele.html">Omeđavanje parcele <svg class="icon"><use href="#i-arrow"/></svg></a></li><li><a href="deoba-parcele.html">Deoba parcele <svg class="icon"><use href="#i-arrow"/></svg></a></li><li><a href="upis-stana-u-katastar.html">Nalaz i mišljenje veštaka građevinske struke <svg class="icon"><use href="#i-arrow"/></svg></a></li></ul>
-    <ul><li><a href="usluge.html">Sve usluge <svg class="icon"><use href="#i-arrow"/></svg></a></li></ul>
-  </div>
-</aside>
+    </aside>
   </div>
 </section>
-
 <section class="cta-band">
   <div class="wrap">
-    <div>
-      <h2>Opišite nam slučaj, a mi ćemo vam reći šta je potrebno</h2>
-      <p>Pozovite nas ili pošaljite poruku. U kratkom razgovoru saznaćete koje snimanje vam je potrebno i kolika je cena.</p>
-    </div>
-    <div class="acts">
-      <a class="btn btn--big" href="tel:+38163320380"><svg class="icon"><use href="#i-phone"/></svg><span class="num">Pozovite 063 320 380</span></a>
-      <a class="btn btn--ghost btn--big" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-msg"/></svg>Viber</a>
-    </div>
+    <div><h2>Zahtev za ponudu</h2><p>Dostavite podatke o nepokretnosti i nameni geodetskih radova putem obrasca za upit.</p></div>
+    <div class="acts"><a class="btn btn--big" href="kontakt.html#upit">Pošaljite upit</a></div>
   </div>
 </section>
 
@@ -864,10 +927,9 @@ h1,h2,h3{text-wrap:balance}
       <div>
         <h4>Kontakt</h4>
         <ul>
-          <li><a href="tel:+38163320380">063 320 380</a></li>
+          <li><a href="tel:+38163320380"><span class="ig-phone-line">063 320 380</span></a></li>
           <li><a href="mailto:studiointergeo@gmail.com">studiointergeo@gmail.com</a></li>
-          <li>Ruzveltova 4, Zvezdara</li>
-          <li>Gročanska 6, Vračar</li>
+          <li><span class="ig-office-line">Ruzveltova 4, Beograd</span></li>
           <li>Svakog dana 7–21&nbsp;h</li>
         </ul>
       </div>
@@ -902,7 +964,7 @@ h1,h2,h3{text-wrap:balance}
       <a class="dc-btn dc-btn--wa" href="https://wa.me/38163320380?text=Dobar%20dan%2C%20pi%C5%A1em%20sa%20sajta%20INTERGEO." target="_blank" rel="noopener"><svg class="icon"><use href="#i-msg"/></svg>WhatsApp</a>
       <a class="dc-btn dc-btn--viber" href="viber://chat?number=%2B38163320380"><svg class="icon"><use href="#i-phone"/></svg>Viber</a>
     </div>
-    <a class="dc-call" href="tel:+38163320380">ili pozovite 063 320 380</a>
+    <a class="dc-call ig-call-btn" href="tel:+38163320380"><span class="ig-call-line">ili pozovite 063 320 380</span></a>
   </div>
   <button class="dc-toggle" type="button" aria-expanded="false" aria-controls="dc-panel"><span class="dc-toggle-ic"><svg class="icon"><use href="#i-chat"/></svg></span><span class="label">Pitajte nas</span><i class="dc-badge" aria-hidden="true"></i></button>
 </div>
